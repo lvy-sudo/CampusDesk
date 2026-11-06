@@ -1,0 +1,50 @@
+# Dependencies
+node_modules/
+
+# Frontend build and test output
+dist/
+.vite/
+coverage/
+*.tsbuildinfo
+
+# Rust / Tauri build output
+target/
+src-tauri/target/
+src-tauri/gen/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Local data and database sidecar files
+*.sqlite
+*.sqlite3
+*.db
+*.db-shm
+*.db-wal
+*.db-journal
+
+# Logs and temporary files
+*.log
+tmp/
+.temp/
+*.tmp
+
+# Packaging output
+release/
+*.msi
+*.nsis.zip
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor settings
+.idea/
+.vscode/*
+!.vscode/extensions.json
+# Electron build output
+out/
+dist-web/
