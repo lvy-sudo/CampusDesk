@@ -21,7 +21,7 @@ CampusDesk 是一款**本地优先**的 Windows 校园桌面工作台，把周�
 CampusDesk-Setup-<版本号>.exe
 ```
 
-当前 `v0.1.0` 对应的文件为：
+当前 `v1.1.0` 对应的文件为：
 
 ```text
 CampusDesk-Setup-1.1.0.exe
@@ -31,7 +31,7 @@ CampusDesk-Setup-1.1.0.exe
 
 ### 2. 安装
 
-1. 双击下载好的 `CampusDesk-Setup-0.1.0.exe`。
+1. 双击下载好的 `CampusDesk-Setup-1.1.0.exe`。
 2. 在安装向导中选择安装位置，或保持默认位置：
    `C:\Users\<用户名>\AppData\Local\Programs\CampusDesk`
 3. 按向导完成安装。
@@ -46,7 +46,7 @@ CampusDesk-Setup-1.1.0.exe
 
 请先确认安装包来自本仓库的 Releases 页面。确认来源可信后，可选择“更多信息” → “仍要运行”。
 
-`v0.1.0` 安装包 SHA-256：
+`v1.1.0` 安装包 SHA-256：
 
 ```text
 59ACC9ED1B2896E04BE5D46E26D88952BF31F156C3D98C088FF654163DCFBEDD
@@ -55,7 +55,7 @@ CampusDesk-Setup-1.1.0.exe
 可在 PowerShell 中校验：
 
 ```powershell
-Get-FileHash .\CampusDesk-Setup-0.1.0.exe -Algorithm SHA256
+Get-FileHash .\CampusDesk-Setup-1.1.0.exe -Algorithm SHA256
 ```
 
 ### 4. 升级
