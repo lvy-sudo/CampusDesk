@@ -2,7 +2,7 @@
 
 CampusDesk 是一款**本地优先**的 Windows 校园桌面工作台，把周课表、待办事项、富文本笔记和今日安排放在同一屏，并支持桌面悬浮窗快速访问。
 
-当前版本：`v0.1.0`  
+当前版本：`v1.1.0`  
 支持系统：Windows 10 / 11 x64  
 技术栈：Electron + React + TypeScript + Vite  
 数据存储：仅保存在本机，当前版本不需要联网
@@ -24,7 +24,7 @@ CampusDesk-Setup-<版本号>.exe
 当前 `v0.1.0` 对应的文件为：
 
 ```text
-CampusDesk-Setup-0.1.0.exe
+CampusDesk-Setup-1.1.0.exe
 ```
 
 安装包约 84 MB。请不要只下载源码压缩包；源码压缩包中不包含可直接安装的安装程序。
